@@ -22,23 +22,10 @@
 
 ## 国内镜像
 
-`https://gh-proxy.com/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/latest.json`
+`https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/latest.json`
 
 管理器自身更新使用内置 RSA 公钥验证签名清单，并核对 ZIP、EXE 和归档大小。管理器拒绝篡改包、同版本和降级包，并在新版立即启动失败时恢复上一版本。
 
 ## 校验值
 
-```text
-LarpCityManager.exe
-EBE28A17F19D7DBBA767FF2F3F982080DF76B18057FFF0BCF605D4D5135F9370
-
-LarpCityManager-1.0.8.zip
-5722B4239BE312D40E6D227BF1DD909F81F8B62885D86EEF2EBB324688F4CE3C
-
-LarpCityManager-1.0.8-share.zip
-8057D81B2644889E7A0B049F6D2EA419286569117887EF1595C29DE8F1F24BC7
-```
-
-## Windows 提示
-
-当前版本没有 Microsoft Authenticode 代码签名证书，Windows 可能显示“未知发布者”。自更新完整性仍由 RSA 签名清单与 SHA-256 校验保护。
+以下校验值会在最终二进制重新构建后更新。
