@@ -11,6 +11,8 @@
 
 完整分享包只包含管理器、签名清单、校验清单和使用说明，不包含游戏、LarpCity、Kerosene、Streamline 或其他组件。首次部署和后续更新由管理器从国内可访问的 GitHub 镜像查询发布记录，再核对大小和 SHA-256 下载。
 
+管理器启动时和每小时自动检查组件与管理器更新。
+
 ## 当前版本
 
 - 管理器：`1.0.8`
@@ -22,19 +24,19 @@
 
 `https://gh-proxy.com/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/latest.json`
 
-管理器自身更新使用内置 RSA 公钥验证签名清单，并核对 ZIP、EXE 和归档大小。管理器拒绝篡改包、同版本和降级包。
+管理器自身更新使用内置 RSA 公钥验证签名清单，并核对 ZIP、EXE 和归档大小。管理器拒绝篡改包、同版本和降级包，并在新版立即启动失败时恢复上一版本。
 
 ## 校验值
 
 ```text
 LarpCityManager.exe
-BF7E046CFF98F05ACA2CBDDB67C98A59116FCFFD15271CF4BE620B302D343550
+EBE28A17F19D7DBBA767FF2F3F982080DF76B18057FFF0BCF605D4D5135F9370
 
 LarpCityManager-1.0.8.zip
-EBB1F9F324F10E8EA62384BECEE61CBF18A20A7AC9538B388146EEC591028FF3
+5722B4239BE312D40E6D227BF1DD909F81F8B62885D86EEF2EBB324688F4CE3C
 
 LarpCityManager-1.0.8-share.zip
-0E7CACCE4458511B8B91410BA911C5D9A43F51EA6A4FF1503289C6231379882F
+8057D81B2644889E7A0B049F6D2EA419286569117887EF1595C29DE8F1F24BC7
 ```
 
 ## Windows 提示
