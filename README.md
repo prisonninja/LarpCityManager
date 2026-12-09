@@ -4,8 +4,8 @@
 
 ## 下载
 
-- [完整分享包 `LarpCityManager-1.0.10-share.zip`](LarpCityManager-1.0.10-share.zip)
-- [管理器更新包 `LarpCityManager-1.0.10.zip`](LarpCityManager-1.0.10.zip)
+- [完整分享包 `LarpCityManager-1.0.11-share.zip`](LarpCityManager-1.0.11-share.zip)
+- [管理器更新包 `LarpCityManager-1.0.11.zip`](LarpCityManager-1.0.11.zip)
 - [签名更新清单 `latest.json`](latest.json)
 - [使用说明](使用说明.txt)
 
@@ -15,7 +15,7 @@
 
 ## 当前版本
 
-- 管理器：`1.0.10`
+- 管理器：`1.0.11`
 - LarpCity：`v1.3.0`
 - Kerosene：`v0.10.0-alpha`（可选）
 - Streamline：`v2.14.16`（可选，NVIDIA RTX 40/50）
@@ -24,19 +24,19 @@
 
 `https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/latest.json`
 
-管理器自身更新使用内置 RSA 公钥验证签名清单，并核对 ZIP、EXE 和归档大小。管理器拒绝篡改包、同版本和降级包，并在新版立即启动失败时恢复上一版本。
+管理器自身更新使用内置 RSA 公钥验证签名清单，并核对 ZIP、EXE 和归档大小。管理器拒绝篡改包、同版本和降级包，并在新版立即启动失败时恢复上一版本。镜像请求带动态防缓存参数，避免拿到旧清单。
 
 ## 校验值
 
 ```text
 LarpCityManager.exe
-8A8BAB11347F60F0769FEAA2C98AB5017EAAB2B1DA824B8EB75B13CB4A2198C4
+D3B0E35CB4D346B7A5C54C3FC2CD217A6364B8F7D23CA4D862D8FBBCC4E4F475
 
-LarpCityManager-1.0.10.zip
-C015D3058BEF9DA4DD5967A94A1A06999EB7039B114F2115B26E9A329CDD87B0
+LarpCityManager-1.0.11.zip
+DAFD0868F4C3FF55CDADFAD022AF493C836BCCFC26C3C12325FEAF62378D6FA7
 
-LarpCityManager-1.0.10-share.zip
-1267AC6D5A6AE85A820B9520A29D70A4FC8C4249F286853C0DF98FF81924CDD6
+LarpCityManager-1.0.11-share.zip
+F30D483067CA9AAC17072EE9755BDCB1E17842C33871A8D9EF210E45B0AA8C9E
 ```
 
 ## Windows 提示
