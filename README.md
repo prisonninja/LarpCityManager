@@ -4,10 +4,10 @@
 
 ## 下载
 
-- [完整分享包 `LarpCityManager-1.0.11-share.zip`](LarpCityManager-1.0.11-share.zip)
-- [管理器更新包 `LarpCityManager-1.0.11.zip`](LarpCityManager-1.0.11.zip)
-- [签名更新清单 `latest.json`](latest.json)
-- [使用说明](使用说明.txt)
+- [完整分享包 `LarpCityManager-1.0.11-share.zip`](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/LarpCityManager-1.0.11-share.zip)
+- [管理器更新包 `LarpCityManager-1.0.11.zip`](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/LarpCityManager-1.0.11.zip)
+- [签名更新清单 `latest.json`](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/latest.json)
+- [使用说明](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt)
 
 完整分享包只包含管理器、签名清单、校验清单和使用说明，不包含游戏、LarpCity、Kerosene、Streamline 或其他组件。首次部署和后续更新由管理器从国内可访问的 GitHub 镜像查询发布记录，再核对大小和 SHA-256 下载。
 
