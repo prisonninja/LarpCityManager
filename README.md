@@ -2,17 +2,18 @@
 
 面向 Windows 10/11 x64 的 LARP 部署和更新管理器。程序本体只包含管理器，不内置游戏、LARP、Kerosene 或 Streamline。
 
-## 下载 1.2.2
+## 下载 1.2.3
 
-- 国内镜像：[LarpCityManager-1.2.2.zip](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/LarpCityManager-1.2.2.zip)
-- GitHub：[LarpCityManager-1.2.2.zip](https://github.com/prisonninja/LarpCityManager/raw/refs/heads/main/LarpCityManager-1.2.2.zip)
+- 国内镜像：[LarpCityManager-1.2.3.zip](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/LarpCityManager-1.2.3.zip)
+- GitHub：[LarpCityManager-1.2.3.zip](https://github.com/prisonninja/LarpCityManager/raw/refs/heads/main/LarpCityManager-1.2.3.zip)
 - [签名更新清单](https://gh-proxy.org/https://raw.githubusercontent.com/prisonninja/LarpCityManager/main/latest.json)
 - [使用说明](使用说明.txt) · [SHA-256](SHA256SUMS.txt)
 
 解压后启动 **LarpCityManager.exe**。新版在「维护 → 检查管理器更新」升级，1.0.13 在「组件与更新 → 管理器本体」检查更新。
 
-## 1.2.2
+## 1.2.3
 
+- 并发检查会合并到同一次签名清单请求；管理器及更新源状态采用安全替换。
 - 修复同版本的 LARP 文件缺失时可能误判启动脚本未找到的问题。文件已一致时保留原文件。
 - 升级 LARP 时同步官方启动脚本，并迁移可识别的分辨率、显示模式、超分、帧生成和基础帧率设置。
 - 保留游戏目录、画质配置、用户脚本、存档、缓存和其他修改器文件。

@@ -1,4 +1,4 @@
-LarpCity Manager 1.2.2
+LarpCity Manager 1.2.3
 
 安装与部署
 
